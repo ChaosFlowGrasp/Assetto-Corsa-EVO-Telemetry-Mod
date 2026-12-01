@@ -32,4 +32,4 @@ Get the latest version of the mod, installation guides, and updates on the offic
 2. Extract the contents into your main *Assetto Corsa EVO* game directory.
 3. Launch the game and use the configuration menu to set up your overlay preferences.
 4. Activate your temporary license using the free key provided above if prompted.
-                                       
+                                        
